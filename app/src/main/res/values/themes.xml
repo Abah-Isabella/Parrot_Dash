@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme -->
+    <style name="Theme.BuzzFlight" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary colors -->
+        <item name="colorPrimary">#667eea</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#764ba2</item>
+        <item name="colorOnPrimaryContainer">#FFFFFF</item>
+
+        <!-- Surface colors -->
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#1C1B1F</item>
+        <item name="colorSurfaceVariant">#F3F3F3</item>
+        <item name="colorOnSurfaceVariant">#49454F</item>
+
+        <!-- Background colors -->
+        <item name="android:colorBackground">#F5F5F5</item>
+        <item name="colorOnBackground">#1C1B1F</item>
+
+        <!-- Outline -->
+        <item name="colorOutline">#E0E0E0</item>
+
+        <!-- System bars -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+
+        <item name="materialButtonStyle">@style/Widget.AppCompat.Button</item>
+        <item name="android:buttonStyle">@style/Widget.AppCompat.Button</item>
+    </style>
+
+    <!-- Action Bar Theme -->
+    <style name="Theme.BuzzFlight.ActionBar" parent="Theme.BuzzFlight">
+        <item name="windowActionBar">true</item>
+        <item name="windowNoTitle">false</item>
+        <item name="colorPrimary">#667eea</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+    </style>
+
+
+
+</resources>

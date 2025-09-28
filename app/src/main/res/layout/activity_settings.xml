@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Settings Title -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_gravity="center"
+            android:layout_marginBottom="32dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⚙️"
+                android:textSize="32sp"
+                android:layout_marginEnd="12dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Settings"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="?attr/colorOnBackground"
+                android:fontFamily="sans-serif-medium" />
+        </LinearLayout>
+
+        <!-- Game Settings Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_background"
+            android:elevation="4dp"
+            android:padding="20dp"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🎮 Game Settings"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="?attr/colorOnSurface"
+                android:layout_marginBottom="20dp" />
+
+            <Switch
+                android:id="@+id/switchMusic"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🎵 Background Music"
+                android:textSize="16sp"
+                android:textColor="?attr/colorOnSurface"
+                android:padding="12dp"
+                android:layout_marginBottom="12dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="?attr/colorOutline"
+                android:alpha="0.3"
+                android:layout_marginVertical="8dp" />
+
+            <Switch
+                android:id="@+id/switchDarkMode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🌙 Dark Mode"
+                android:textSize="16sp"
+                android:textColor="?attr/colorOnSurface"
+                android:padding="12dp" />
+
+        </LinearLayout>
+
+        <!-- Developer Section Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_background"
+            android:elevation="4dp"
+            android:padding="20dp"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="👨‍💻 Developer"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="?attr/colorOnSurface"
+                android:layout_marginBottom="20dp" />
+
+            <Button
+                android:id="@+id/btnAboutUs"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="📖 About Us"
+                android:textSize="16sp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/button_developer"
+                android:textColor="@android:color/white"
+                android:elevation="2dp"
+                android:stateListAnimator="@null" />
+
+            <Button
+                android:id="@+id/btnContactUs"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="📧 Contact Us"
+                android:textSize="16sp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/button_developer"
+                android:textColor="@android:color/white"
+                android:elevation="2dp"
+                android:stateListAnimator="@null" />
+
+            <Button
+                android:id="@+id/btnRateUs"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="⭐ Rate Us"
+                android:textSize="16sp"
+                android:background="@drawable/button_rate"
+                android:textColor="@android:color/white"
+                android:elevation="2dp"
+                android:stateListAnimator="@null" />
+
+        </LinearLayout>
+
+        <!-- Info Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_background"
+            android:elevation="2dp"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="💡 Settings Information\n\n• Background music will play during gameplay\n• Dark mode switches between light and dark themes\n• All settings are saved automatically\n• Rate us to support the development!"
+                android:textSize="14sp"
+                android:textColor="?attr/colorOnSurface"
+                android:lineSpacingExtra="4dp"
+                android:alpha="0.8" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

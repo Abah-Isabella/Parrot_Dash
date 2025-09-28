@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.buzzflight">
+
+    <application
+        android:allowBackup="true"
+        android:label="Parrot Dash"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.BuzzFlight">
+
+        <!-- Splash Activity - Entry Point -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.BuzzFlight"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Main Activity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:theme="@style/Theme.BuzzFlight"
+            android:screenOrientation="portrait" />
+
+        <!-- Game Activity -->
+        <activity
+            android:name=".GameActivity"
+            android:exported="false"
+            android:theme="@style/Theme.BuzzFlight"
+            android:screenOrientation="portrait"
+            android:keepScreenOn="true" />
+
+        <!-- Settings Activity -->
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.BuzzFlight.ActionBar"
+            android:screenOrientation="portrait" />
+
+        <!-- Help Activity -->
+        <activity
+            android:name=".HelpActivity"
+            android:exported="false"
+            android:theme="@style/Theme.BuzzFlight.ActionBar"
+            android:screenOrientation="portrait" />
+
+        <!-- About Us Activity -->
+        <activity
+            android:name=".AboutUsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.BuzzFlight.ActionBar"
+            android:screenOrientation="portrait" />
+
+        <!-- Contact Us Activity -->
+        <activity
+            android:name=".ContactUsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.BuzzFlight.ActionBar"
+            android:screenOrientation="portrait" />
+
+    </application>
+
+</manifest>
